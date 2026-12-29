@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damal2084amal.github.io/sitemap.xml

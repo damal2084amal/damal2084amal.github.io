@@ -1766,6 +1766,17 @@ td.num {
   gap: 12px;
 }
 
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-privacy {
+  font-size: 0.82rem;
+  color: #B4BCD6;
+}
+
 .back-top {
   color: var(--bg);
   font-weight: 600;
